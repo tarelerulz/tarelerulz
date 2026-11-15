@@ -5,6 +5,7 @@ I tune speech models to run offline on small hardware: a Raspberry Pi 400, an An
 ## Highlights
 
 - **[oido](https://github.com/tarelerulz/oido)**: offline speech-to-text with a tuned Pi 400 build. It also runs on the Pi's GPU, level with the CPU on a 10 s clip. [How it got there](https://github.com/tarelerulz/gpu-port-kit/blob/main/OIDO_GPU_STORY.md).
+- **[oido-streaming](https://github.com/tarelerulz/oido-streaming)**: the live streaming dictation code for oido on the Pi 400 GPU (chunked encoder on the GPU, VAD with a 5 s pre-roll).
 - **[gpu-port-kit](https://github.com/tarelerulz/gpu-port-kit)**: tools, layout tests and measured results for porting models to the Pi 4/400 GPU (Vulkan, V3D), including a hand-written QPU matmul.
 - **[pi-gpu-asr4all](https://github.com/tarelerulz/pi-gpu-asr4all)**: asr4all-m speech-to-text on the Pi GPU with hand-written shaders.
 - **[pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes)**: measured results for speech-to-text, text-to-speech and small LLMs on a Pi 400.
