@@ -11,3 +11,7 @@ I tune speech models to run offline on small hardware: a Raspberry Pi 400, an An
 - **[pi-wake-word](https://github.com/tarelerulz/pi-wake-word)**: train a tiny wake-word model on your own voice on a Pi.
 - **[pi-code](https://github.com/tarelerulz/pi-code)**: a small dependency-free agent CLI for a local llama.cpp server.
 - **[pico-experiments](https://github.com/tarelerulz/pico-experiments)** and **[universal_build_pico](https://github.com/tarelerulz/universal_build_pico)**: RP2040 experiments, including llama2.c stories260K on the Pico.
+
+## Contributions
+
+- **[audio.cpp](https://github.com/0xShug0/audio.cpp)** (upstream): two merged pull requests for the sanotts TTS engine, an opt-in ARM NEON CPU decoder ([#860](https://github.com/0xShug0/audio.cpp/pull/860)) and word timestamps with that decoder ([#1221](https://github.com/0xShug0/audio.cpp/pull/1221)).
