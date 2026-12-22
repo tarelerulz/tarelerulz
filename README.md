@@ -1,5 +1,7 @@
 # Tarel
 
+**[All speed and accuracy numbers, every build, on one page](https://github.com/tarelerulz/SpeechVoice/blob/main/SPEED.md)**
+
 I tune speech models to run offline on small hardware: a Raspberry Pi 400, an Android phone and a Pico.
 
 ## Highlights
