@@ -17,6 +17,15 @@ I tune speech models to run offline on small hardware: a Raspberry Pi 400, an An
 - **[pi-code](https://github.com/tarelerulz/pi-code)**: a small dependency-free agent CLI for a local llama.cpp server.
 - **[pico-experiments](https://github.com/tarelerulz/pico-experiments)** and **[universal_build_pico](https://github.com/tarelerulz/universal_build_pico)**: RP2040 experiments, including llama2.c stories260K on the Pico.
 
+## Speed on a PC (Intel Core i5-2500)
+
+| | FreeBSD | Windows 10 |
+|---|---:|---:|
+| Oido, 11 s of speech to text | 138 ms | 141 ms |
+| Heart Nano | 41 ms (6.9 s of audio) | 139 ms (different test) |
+
+[All speed numbers and how they were measured](https://github.com/tarelerulz/SpeechVoice/blob/main/SPEED.md).
+
 ## Contributions
 
 **[audio.cpp](https://github.com/0xShug0/audio.cpp)** (upstream): 9 merged pull requests.
