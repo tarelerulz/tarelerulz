@@ -30,9 +30,9 @@ I tune speech models to run offline on small hardware: a Raspberry Pi 400, an An
 
 ## Contributions
 
-**[audio.cpp](https://github.com/0xShug0/audio.cpp)** (upstream): 9 merged pull requests.
+**[audio.cpp](https://github.com/0xShug0/audio.cpp)** (upstream): 10 merged pull requests.
 
 - ARM speed-ups for the sanoTTS voices: [#860](https://github.com/0xShug0/audio.cpp/pull/860), [#1394](https://github.com/0xShug0/audio.cpp/pull/1394), [#1421](https://github.com/0xShug0/audio.cpp/pull/1421), [#1428](https://github.com/0xShug0/audio.cpp/pull/1428)
 - Word timestamps and contraction pronunciation in sanoTTS: [#1221](https://github.com/0xShug0/audio.cpp/pull/1221), [#1417](https://github.com/0xShug0/audio.cpp/pull/1417)
 - Faster long-text speech and WAV saving: [#1426](https://github.com/0xShug0/audio.cpp/pull/1426), [#1427](https://github.com/0xShug0/audio.cpp/pull/1427), [#1436](https://github.com/0xShug0/audio.cpp/pull/1436)
-- Open: a NeMo Conformer-CTC speech-to-text model port, [#1474](https://github.com/0xShug0/audio.cpp/pull/1474)
+- NeMo Conformer-CTC speech-to-text model port: [#1474](https://github.com/0xShug0/audio.cpp/pull/1474)
